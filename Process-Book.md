@@ -4,3 +4,8 @@
 * Webpagina met informatie van gen toegevoegd aan cvs bestand.
 * Interactiviteit toegevoegd: Informatie van de genen wordt getoond en een webpagina van PubMed met informatie van het gen (link is uiteindelijk klikbaar)
 * Kleur afhankelijk van hersenaandoening en per hersenaandoening afhankelijk van de rank
+
+### Woensdag 10 juni
+* Tooltip valt niet meer van het scherm af
+* Gewerkt aan fisheye maar dit werkt nog niet
+* Code review: voeg comments toe aan code

@@ -9,3 +9,8 @@
 * Tooltip valt niet meer van het scherm af
 * Gewerkt aan fisheye maar dit werkt nog niet
 * Code review: voeg comments toe aan code
+
+### Donderdag 11 juni
+* Comments toegevoegd aan code
+* Gewone fisheye werkt, maar is niet helemaal geschikt
+* Begonnen met werken aan een ander soort fisheye

@@ -14,3 +14,15 @@
 * Comments toegevoegd aan code
 * Gewone fisheye werkt, maar is niet helemaal geschikt
 * Begonnen met werken aan een ander soort fisheye
+
+### Vrijdag 12 juni
+* Eerste deel van ander soort fisheye werkt
+
+## Week 3
+### Maandag 15 juni
+* Ander soort fisheye werkt
+* Uitzoeken hoe selectiefunctie werkt
+
+### Dinsdag 16 juni
+* Selectiefunctie toegevoegd
+* Beginnen met pagina opmaken

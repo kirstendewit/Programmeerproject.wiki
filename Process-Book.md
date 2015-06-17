@@ -26,3 +26,8 @@
 ### Dinsdag 16 juni
 * Selectiefunctie toegevoegd
 * Beginnen met pagina opmaken
+
+### Woensdag 17 juni
+* Code opschonen
+* Opmaak pagina
+* Code review: scripts goed in HTML zetten

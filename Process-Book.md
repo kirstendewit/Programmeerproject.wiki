@@ -31,3 +31,9 @@
 * Code opschonen
 * Opmaak pagina
 * Code review: scripts goed in HTML zetten
+
+### Donderdag 18 juni
+* Visualisatie optimaliseren
+* Commentaar code review verwerken
+* Opmaak pagina
+* Beginnen aan verslag

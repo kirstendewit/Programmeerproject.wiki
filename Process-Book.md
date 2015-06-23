@@ -37,3 +37,7 @@
 * Commentaar code review verwerken
 * Opmaak pagina
 * Beginnen aan verslag
+
+### Maandag 23 juni
+* Buttons gemaakt
+* "gewone grafiek" toevoegd, zit nog bug in
